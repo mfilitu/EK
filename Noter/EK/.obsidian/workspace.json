@@ -8,49 +8,45 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c195ce100592f025",
+            "id": "32e40852adc287da",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Sem1/SysUd/2. Informationsindsamling.md",
+                "file": "Sem2/SysUd/2. Software Quality & Testing.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2. Informationsindsamling"
+              "title": "2. Software Quality & Testing"
             }
           },
           {
-            "id": "7a7e094c30ee2a43",
+            "id": "ab96f0fa6c8841a4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Sem1/SysUd/3. Peer review, Use Case diagram og System Sequence Diagrams.md",
-                "mode": "source",
-                "source": false
+                "file": "Sem2/SysUd/Slides/QUALITY CONCEPTS.pdf"
               },
-              "icon": "lucide-file",
-              "title": "3. Peer review, Use Case diagram og System Sequence Diagrams"
+              "icon": "lucide-file-text",
+              "title": "QUALITY CONCEPTS"
             }
           },
           {
-            "id": "ded4b474da037379",
+            "id": "ae3d7fbdb6c53967",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Sem1/SysUd/6. Aktivitetsdiagram.md",
-                "mode": "source",
-                "source": false
+                "file": "Sem2/SysUd/Slides/SOFTWARE TESTING.pdf"
               },
-              "icon": "lucide-file",
-              "title": "6. Aktivitetsdiagram"
+              "icon": "lucide-file-text",
+              "title": "SOFTWARE TESTING"
             }
           },
           {
-            "id": "0aa46a0241df64b7",
+            "id": "e55da132716bd278",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -61,30 +57,6 @@
               },
               "icon": "lucide-file",
               "title": "4. Domain model"
-            }
-          },
-          {
-            "id": "21831bee87ebf0df",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Sem1/SysUd/Slides/utf-8''Domain_20model_20Diagram_20cahl_202026.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "utf-8''Domain_20model_20Diagram_20cahl_202026"
-            }
-          },
-          {
-            "id": "7edb1ab27d91866e",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "Sem2/IT- og foretningsudvikling/Slides/Feasibiliy-Study.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "Feasibiliy-Study"
             }
           }
         ],
@@ -166,7 +138,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Sem1/SysUd/4. Domain model.md",
+                "file": "Sem2/SysUd/Pensumliste.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -185,7 +157,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Sem1/SysUd/4. Domain model.md",
+                "file": "Sem2/SysUd/Pensumliste.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -228,7 +200,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Sem1/SysUd/4. Domain model.md",
+                "file": "Sem2/SysUd/Pensumliste.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -265,39 +237,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "0aa46a0241df64b7",
+  "active": "e55da132716bd278",
   "lastOpenFiles": [
-    "Sem1/SysUd/Slides/utf-8''Domain_20model_20Diagram_20cahl_202026.pdf",
-    "Sem1/SysUd/4. Domain model.md",
-    "Sem2/SysUd/Pensumliste.md",
-    "Sem1/SysUd/Slides/UML_Use Case Diagram cahl 2026.pdf",
-    "Sem1/SysUd/3. Peer review, Use Case diagram og System Sequence Diagrams.md",
-    "Sem1/SysUd/7. Class diagram.md",
-    "Sem1/SysUd/Slides/Activity diagram cahl 2026.pdf",
     "Sem1/SysUd/6. Aktivitetsdiagram.md",
-    "Sem1/SysUd/2. Informationsindsamling.md",
-    "Sem1/SysUd/9. Kvalitetssikring.md",
-    "Sem1/SysUd/Slides/Evolutionary Requirements and Use cases vs User stories 2026.pdf",
-    "Sem1/SysUd/5. SCRUM.md",
-    "Sem2/SysUd/Slides/MODEL-VIEW-CONTROLLER.pdf",
-    "Sem2/SysUd/1. Model-View-Controller (MVC) Pattern.md",
-    "Sem2/IT- og foretningsudvikling/Recap.md",
-    "Sem2/IT- og foretningsudvikling/Slides/Feasibiliy-Study.pdf",
-    "Sem2/SysUd/Slides/SOFTWARE TESTING.pdf",
-    "Sem2/SysUd/2. Software Quality & Testing.md",
-    "Sem2/IT- og foretningsudvikling/Slides/Stakeholder_Analysis.pdf",
-    "Sem2/IT- og foretningsudvikling/Slides/Stakeholder_Analysis_Theory.pdf",
-    "Screenshot 2026-11-17 at 09.38.44.png",
-    "Screenshot 2026-11-17 at 09.33.22.png",
-    "Screenshot 2026-11-17 at 09.16.13.png",
-    "Screenshot 2026-11-17 at 09.11.04 1.png",
-    "Screenshot 2026-11-17 at 09.11.04.png",
-    "Sem1/SysUd/1. Intro til Systemudvikling.md",
-    "Sem1/SysUd/10. Comprehension.md",
-    "Untitled.canvas",
+    "Sem2/SysUd/Pensumliste.md",
     "Sem2/SysUd/Images/Screenshot 2026-11-10 at 09.23.12.png",
     "Sem2/SysUd/Images",
     "().md",
-    "Sem2/SysUd/Slides/QUALITY CONCEPTS.pdf"
+    "Sem2/SysUd/Slides/SOFTWARE TESTING.pdf",
+    "Sem2/SysUd/Slides/QUALITY CONCEPTS.pdf",
+    "Sem2/SysUd/2. Software Quality & Testing.md",
+    "Sem2/SysUd/1. Model-View-Controller (MVC) Pattern.md"
   ]
 }
